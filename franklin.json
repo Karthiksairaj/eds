@@ -1,0 +1,6 @@
+{
+  "version": 5,
+  "paths": {
+    "/": { "template": "document" }
+  }
+}
